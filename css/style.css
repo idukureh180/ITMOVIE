@@ -1,0 +1,284 @@
+
+/* Réinitialisation générale */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/* Style général */
+body {
+    font-family: Arial, sans-serif;
+    background-color: #111111;
+    color: #ffffff;
+    line-height: 1.6;
+}
+
+/* Barre de navigation */
+.navbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 20px 7%;
+    background-color: #1b1b1b;
+}
+
+.logo {
+    color: #e50914;
+    font-size: 26px;
+    font-weight: bold;
+    text-decoration: none;
+}
+
+.nav-links {
+    display: flex;
+    gap: 25px;
+}
+
+.nav-links a {
+    color: #ffffff;
+    text-decoration: none;
+    font-size: 15px;
+}
+
+.nav-links a:hover,
+.nav-links a.active {
+    color: #e50914;
+}
+
+/* Présentation */
+.hero {
+    text-align: center;
+    padding: 80px 20px;
+    background-color: #202020;
+}
+
+.hero h1 {
+    font-size: 36px;
+    margin-bottom: 15px;
+}
+
+.hero p {
+    color: #cccccc;
+    margin-bottom: 25px;
+}
+
+/* Boutons */
+.btn {
+    display: inline-block;
+    background-color: #e50914;
+    color: #ffffff;
+    padding: 12px 22px;
+    border: none;
+    border-radius: 5px;
+    text-decoration: none;
+    cursor: pointer;
+    font-size: 15px;
+}
+
+.btn:hover {
+    background-color: #b80710;
+}
+
+/* Section des films */
+.movies-section {
+    padding: 50px 7%;
+}
+
+.movies-section h2 {
+    font-size: 26px;
+    margin-bottom: 30px;
+}
+
+.movies-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(160px, 1fr));
+    gap: 25px;
+}
+
+/* Bouton charger plus */
+.load-more {
+    display: block;
+    margin: 35px auto 0;
+}
+
+/* Pied de page */
+footer {
+    background-color: #1b1b1b;
+    text-align: center;
+    padding: 20px;
+    color: #aaaaaa;
+    font-size: 14px;
+}
+
+/* Adaptation aux téléphones */
+@media (max-width: 600px) {
+    .navbar {
+        flex-direction: column;
+        gap: 15px;
+    }
+
+    .hero h1 {
+        font-size: 27px;
+    }
+
+    .movies-section {
+        padding: 35px 5%;
+    }
+}
+
+/* Cartes des films */
+.movie-card {
+    background-color: #1b1b1b;
+    border-radius: 8px;
+    overflow: hidden;
+    transition: transform 0.2s ease;
+}
+
+.movie-card:hover {
+    transform: translateY(-5px);
+}
+
+.movie-card img {
+    width: 100%;
+    height: 260px;
+    object-fit: cover;
+    display: block;
+}
+
+.movie-card h3 {
+    font-size: 16px;
+    padding: 12px 10px 5px;
+}
+
+.movie-card p {
+    color: #aaaaaa;
+    font-size: 14px;
+    padding: 0 10px 10px;
+}
+
+.movie-card a {
+    display: inline-block;
+    color: #e50914;
+    text-decoration: none;
+    font-size: 14px;
+    margin: 0 10px 15px;
+}
+
+.movie-card a:hover {
+    text-decoration: underline;
+}
+
+/* État du bouton */
+.load-more:disabled {
+    opacity: 0.6;
+    cursor: wait;
+}
+
+/* Page de recherche */
+.search-section {
+    text-align: center;
+    padding: 60px 20px 30px;
+}
+
+.search-section h1 {
+    font-size: 32px;
+    margin-bottom: 10px;
+}
+
+.search-section p {
+    color: #cccccc;
+    margin-bottom: 25px;
+}
+
+#search-input {
+    width: 100%;
+    max-width: 550px;
+    padding: 15px;
+    border: 1px solid #444444;
+    border-radius: 6px;
+    background-color: #222222;
+    color: #ffffff;
+    font-size: 16px;
+    outline: none;
+}
+
+#search-input:focus {
+    border-color: #e50914;
+}
+
+#search-input::placeholder {
+    color: #999999;
+}
+
+#search-message {
+    color: #cccccc;
+    margin-bottom: 25px;
+}
+
+.load-more[hidden] {
+    display: none;
+}
+
+/* Adaptation mobile */
+@media (max-width: 600px) {
+    .search-section h1 {
+        font-size: 26px;
+    }
+
+    #search-input {
+        width: 100%;
+    }
+}
+
+/* Page de détails du film */
+.movie-details {
+    display: flex;
+    align-items: flex-start;
+    gap: 35px;
+    padding: 60px 7%;
+    max-width: 1200px;
+    margin: auto;
+}
+
+.movie-details > img {
+    width: 280px;
+    border-radius: 8px;
+    object-fit: cover;
+}
+
+.movie-information {
+    flex: 1;
+}
+
+.movie-information h1 {
+    font-size: 32px;
+    margin-bottom: 10px;
+}
+
+.movie-information h2 {
+    font-size: 21px;
+    margin: 25px 0 10px;
+    color: #e50914;
+}
+
+.movie-information p {
+    color: #cccccc;
+    margin-bottom: 15px;
+}
+
+@media (max-width: 650px) {
+    .movie-details {
+        flex-direction: column;
+        align-items: center;
+        padding: 35px 5%;
+    }
+
+    .movie-details > img {
+        width: 220px;
+    }
+
+    .movie-information h1 {
+        font-size: 26px;
+    }
+}

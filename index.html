@@ -1,0 +1,74 @@
+
+<!DOCTYPE html>
+<html lang="fr">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>ITMOVIE - Accueil</title>
+
+    <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+
+    <!-- Barre de navigation -->
+    <header>
+        <nav class="navbar">
+
+            <a href="index.html" class="logo">ITMOVIE</a>
+
+            <div class="nav-links">
+                <a href="index.html" class="active">Accueil</a>
+                <a href="search.html">Rechercher un film</a>
+            </div>
+
+        </nav>
+    </header>
+
+    <main>
+
+        <!-- Présentation -->
+        <section class="hero">
+
+            <h1>Bienvenue sur ITMOVIE</h1>
+
+            <p>
+                Découvrez les films à l'affiche et trouvez
+                votre prochain film préféré.
+            </p>
+
+            <a href="search.html" class="btn">
+                Découvrir les films
+            </a>
+
+        </section>
+
+        <!-- Films à l'affiche -->
+        <section class="movies-section">
+
+            <h2>Films à l'affiche</h2>
+
+            <div id="movies-container" class="movies-grid">
+                <!-- Les films seront affichés ici -->
+            </div>
+
+            <button id="load-more" class="btn load-more">
+                Charger plus
+            </button>
+
+        </section>
+
+    </main>
+
+    <!-- Pied de page -->
+    <footer>
+        <p>&copy; 2026 ITMOVIE - Tous droits réservés.</p>
+    </footer>
+
+    <script type="module" src="js/home.js"></script>
+
+</body>
+
+</html>
